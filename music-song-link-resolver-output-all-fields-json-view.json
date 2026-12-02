@@ -1,0 +1,3761 @@
+[
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s01"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": "GBAHS1600463",
+      "url": null,
+      "title": null,
+      "artist": null,
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "GBAHS1600463",
+      "musicBrainzId": "d7500dd6-b815-4299-88c6-3fbda358f1fc",
+      "title": "Shape of You",
+      "artists": [
+        "Ed Sheeran"
+      ],
+      "durationMs": 233000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "Shape of You",
+        "upc": "190295854126",
+        "releaseDate": "2017-01-06",
+        "source": "deezer",
+        "sourceId": "14996073"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "exact_isrc",
+      "score": null,
+      "evidenceCoverage": 1,
+      "confidence": "high",
+      "warnings": []
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/album/shape-of-you/1193701079?i=1193701392",
+        "status": "matched",
+        "provider": "itunes",
+        "sourceId": "1193701392",
+        "availability": "available",
+        "evidenceType": "metadata_match",
+        "matchScore": 100,
+        "retrievedAt": "2026-12-02T14:24:32.194Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/139470659",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "139470659",
+        "availability": "available",
+        "evidenceType": "exact_isrc",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:32.194Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/0FE9t6xYkqWXU2ahLh6D8X",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "d7500dd6-b815-4299-88c6-3fbda358f1fc",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:32.194Z",
+        "alternateUrls": [
+          "https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3"
+        ]
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=xTvyyoF_LZY",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "d7500dd6-b815-4299-88c6-3fbda358f1fc",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:32.194Z"
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/70891470",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "d7500dd6-b815-4299-88c6-3fbda358f1fc",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:32.194Z",
+        "alternateUrls": [
+          "https://tidal.com/track/70973229"
+        ]
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "s01"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "139470659"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "d7500dd6-b815-4299-88c6-3fbda358f1fc"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "14996073"
+      },
+      {
+        "source": "itunes",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "1193701392"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "139470659"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "d7500dd6-b815-4299-88c6-3fbda358f1fc"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "d7500dd6-b815-4299-88c6-3fbda358f1fc"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "d7500dd6-b815-4299-88c6-3fbda358f1fc"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:33.028Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s05"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": null,
+      "url": "https://music.apple.com/us/song/1499378607",
+      "title": null,
+      "artist": null,
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "USUG11904206",
+      "musicBrainzId": "1a67e215-a19e-40c9-9b12-732de134bf5f",
+      "title": "Blinding Lights",
+      "artists": [
+        "The Weeknd"
+      ],
+      "durationMs": 200000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "After Hours",
+        "upc": "602508836060",
+        "releaseDate": "2020-03-20",
+        "source": "deezer",
+        "sourceId": "137217782"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "provider_lookup+metadata",
+      "score": 100,
+      "evidenceCoverage": 1,
+      "confidence": "high",
+      "warnings": []
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/album/blinding-lights/1499378108?i=1499378607",
+        "status": "matched",
+        "provider": "itunes",
+        "sourceId": "1499378607",
+        "availability": "available",
+        "evidenceType": "provider_lookup",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:33.109Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/908604612",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "908604612",
+        "availability": "unknown",
+        "evidenceType": "isrc_from_match",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:33.109Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/00uqj8HXl0hWr3tnxC0NZ5",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "1a67e215-a19e-40c9-9b12-732de134bf5f",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:33.109Z",
+        "alternateUrls": [
+          "https://open.spotify.com/track/0sf12qNH5qcw8qpgymFOqD",
+          "https://open.spotify.com/track/6qYkmqFsXbj8CQjAdbYz07"
+        ]
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=J7p4bzqLvCw",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "1a67e215-a19e-40c9-9b12-732de134bf5f",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:33.109Z",
+        "alternateUrls": [
+          "https://music.youtube.com/watch?v=fHI8X4OXluQ"
+        ]
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/155054813",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "1a67e215-a19e-40c9-9b12-732de134bf5f",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:33.109Z",
+        "alternateUrls": [
+          "https://tidal.com/track/155056940"
+        ]
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:33.109Z",
+        "referenceId": "908604612"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:33.109Z",
+        "referenceId": "1a67e215-a19e-40c9-9b12-732de134bf5f"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:33.109Z",
+        "referenceId": "137217782"
+      },
+      {
+        "source": "itunes",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:33.109Z",
+        "referenceId": "1499378607"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:33.109Z",
+        "referenceId": "908604612"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:33.109Z",
+        "referenceId": "1a67e215-a19e-40c9-9b12-732de134bf5f"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:33.109Z",
+        "referenceId": "1a67e215-a19e-40c9-9b12-732de134bf5f"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:33.109Z",
+        "referenceId": "1a67e215-a19e-40c9-9b12-732de134bf5f"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:38.785Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s02"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": "GBBKS1000335",
+      "url": null,
+      "title": null,
+      "artist": null,
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "GBBKS1000335",
+      "musicBrainzId": "1a13c710-4b7e-4701-8968-cd61f2e58110",
+      "title": "Rolling in the Deep",
+      "artists": [
+        "Adele"
+      ],
+      "durationMs": 228293,
+      "version": null
+    },
+    "releases": [],
+    "market": "US",
+    "match": {
+      "method": "exact_isrc",
+      "score": null,
+      "evidenceCoverage": 0.9,
+      "confidence": "high",
+      "warnings": []
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/album/rolling-in-the-deep/1544491232?i=1544491233",
+        "status": "matched",
+        "provider": "itunes",
+        "sourceId": "1544491233",
+        "availability": "available",
+        "evidenceType": "metadata_match",
+        "matchScore": 100,
+        "retrievedAt": "2026-12-02T14:24:32.194Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/8086126",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "1a13c710-4b7e-4701-8968-cd61f2e58110",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:32.194Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/4OSBTYWVwsQhGLF9NHvIbR",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "1a13c710-4b7e-4701-8968-cd61f2e58110",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:32.194Z",
+        "alternateUrls": [
+          "https://open.spotify.com/track/6IAZHEBUIGJ6NJKxxOBIEr"
+        ]
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=rYEDA3JcQqw",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "1a13c710-4b7e-4701-8968-cd61f2e58110",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:32.194Z"
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/165910620",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "1a13c710-4b7e-4701-8968-cd61f2e58110",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:32.194Z"
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "s02"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "1a13c710-4b7e-4701-8968-cd61f2e58110"
+      },
+      {
+        "source": "itunes",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "1544491233"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "1a13c710-4b7e-4701-8968-cd61f2e58110"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "1a13c710-4b7e-4701-8968-cd61f2e58110"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "1a13c710-4b7e-4701-8968-cd61f2e58110"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "1a13c710-4b7e-4701-8968-cd61f2e58110"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:38.983Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s06"
+    ],
+    "status": "matched",
+    "input": {
+      "isrc": null,
+      "url": "https://www.deezer.com/track/3135556",
+      "title": null,
+      "artist": null,
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "GBDUW0000059",
+      "musicBrainzId": "f1a6a40f-78f5-4918-968d-f64363bae94c",
+      "title": "Harder, Better, Faster, Stronger",
+      "artists": [
+        "Daft Punk"
+      ],
+      "durationMs": 226000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "Discovery",
+        "upc": "724384960650",
+        "releaseDate": "2001-03-07",
+        "source": "deezer",
+        "sourceId": "302127"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "provider_lookup",
+      "score": null,
+      "evidenceCoverage": null,
+      "confidence": "high",
+      "warnings": []
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/song/697195787",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "f1a6a40f-78f5-4918-968d-f64363bae94c",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:38.829Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/3135556",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "3135556",
+        "availability": "available",
+        "evidenceType": "provider_lookup",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:38.829Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/5W3cjX2J3tjhG8zb6u0qHn",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "f1a6a40f-78f5-4918-968d-f64363bae94c",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:38.829Z"
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=JhulBGMA7G4",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "f1a6a40f-78f5-4918-968d-f64363bae94c",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:38.829Z",
+        "alternateUrls": [
+          "https://music.youtube.com/watch?v=gAjR4_CbPpQ",
+          "https://music.youtube.com/watch?v=yydNF8tuVmU"
+        ]
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/1550549",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "f1a6a40f-78f5-4918-968d-f64363bae94c",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:38.829Z"
+      },
+      "amazonMusic": {
+        "url": "https://music.amazon.com/tracks/B0064UPV9K",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "f1a6a40f-78f5-4918-968d-f64363bae94c",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:38.829Z"
+      }
+    },
+    "provenance": [
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:38.829Z",
+        "referenceId": "3135556"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:38.829Z",
+        "referenceId": "f1a6a40f-78f5-4918-968d-f64363bae94c"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:38.829Z",
+        "referenceId": "302127"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:38.829Z",
+        "referenceId": "f1a6a40f-78f5-4918-968d-f64363bae94c"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:38.829Z",
+        "referenceId": "3135556"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:38.829Z",
+        "referenceId": "f1a6a40f-78f5-4918-968d-f64363bae94c"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:38.829Z",
+        "referenceId": "f1a6a40f-78f5-4918-968d-f64363bae94c"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:38.829Z",
+        "referenceId": "f1a6a40f-78f5-4918-968d-f64363bae94c"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.amazonMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:38.829Z",
+        "referenceId": "f1a6a40f-78f5-4918-968d-f64363bae94c"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:41.288Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s03"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": "GBUM71805979",
+      "url": null,
+      "title": null,
+      "artist": null,
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "GBUM71805979",
+      "musicBrainzId": "eb88ef4d-5718-4363-a7fb-7c4d95cc07ef",
+      "title": "Bohemian Rhapsody (Live Aid)",
+      "artists": [
+        "Queen"
+      ],
+      "durationMs": 148000,
+      "version": "live"
+    },
+    "releases": [
+      {
+        "title": "Bohemian Rhapsody (The Original Soundtrack)",
+        "upc": "602567988847",
+        "releaseDate": "2018-10-19",
+        "source": "deezer",
+        "sourceId": "1007321401"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "exact_isrc",
+      "score": null,
+      "evidenceCoverage": 1,
+      "confidence": "high",
+      "warnings": []
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/album/bohemian-rhapsody-live-aid/6781027361?i=6781027700",
+        "status": "matched",
+        "provider": "itunes",
+        "sourceId": "6781027700",
+        "availability": "available",
+        "evidenceType": "metadata_match",
+        "matchScore": 100,
+        "retrievedAt": "2026-12-02T14:24:32.194Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/4091936771",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "4091936771",
+        "availability": "available",
+        "evidenceType": "exact_isrc",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:32.194Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/3Rvjhi2fdHU7qLIv4a4MCy",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "eb88ef4d-5718-4363-a7fb-7c4d95cc07ef",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:32.194Z"
+      },
+      "youtubeMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      },
+      "tidal": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "s03"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "4091936771"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "eb88ef4d-5718-4363-a7fb-7c4d95cc07ef"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "1007321401"
+      },
+      {
+        "source": "itunes",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "6781027700"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "4091936771"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:32.194Z",
+        "referenceId": "eb88ef4d-5718-4363-a7fb-7c4d95cc07ef"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:42.334Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s07"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": null,
+      "url": null,
+      "title": "Bad Guy",
+      "artist": "Billie Eilish",
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "USUM71900764",
+      "musicBrainzId": "694da04d-1ffc-435c-8b4b-59cc23ac8003",
+      "title": "bad guy",
+      "artists": [
+        "Billie Eilish"
+      ],
+      "durationMs": 194000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?",
+        "upc": "602577427640",
+        "releaseDate": "2019-03-29",
+        "source": "deezer",
+        "sourceId": "91598612"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "metadata",
+      "score": 100,
+      "evidenceCoverage": 0.85,
+      "confidence": "high",
+      "warnings": [
+        "duration_not_supplied",
+        "recording_released_under_multiple_isrcs"
+      ]
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/album/bad-guy/1450695723?i=1450695739",
+        "status": "matched",
+        "provider": "itunes",
+        "sourceId": "1450695739",
+        "availability": "available",
+        "evidenceType": "metadata_match",
+        "matchScore": 100,
+        "retrievedAt": "2026-12-02T14:24:39.027Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/655095912",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "655095912",
+        "availability": "unknown",
+        "evidenceType": "isrc_from_match",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:39.027Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/0fms1uzWwOTHictRpdI6r2",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "694da04d-1ffc-435c-8b4b-59cc23ac8003",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:39.027Z",
+        "alternateUrls": [
+          "https://open.spotify.com/track/3YzEUwZgEEA3EFFbazmSEd"
+        ]
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=ZD6rXLXZOEI",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "694da04d-1ffc-435c-8b4b-59cc23ac8003",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:39.027Z"
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/274871670",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "694da04d-1ffc-435c-8b4b-59cc23ac8003",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:39.027Z"
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:39.027Z",
+        "referenceId": "s07"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:39.027Z",
+        "referenceId": "655095912"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:39.027Z",
+        "referenceId": "694da04d-1ffc-435c-8b4b-59cc23ac8003"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:39.027Z",
+        "referenceId": "91598612"
+      },
+      {
+        "source": "itunes",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:39.027Z",
+        "referenceId": "1450695739"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:39.027Z",
+        "referenceId": "655095912"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:39.027Z",
+        "referenceId": "694da04d-1ffc-435c-8b4b-59cc23ac8003"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:39.027Z",
+        "referenceId": "694da04d-1ffc-435c-8b4b-59cc23ac8003"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:39.027Z",
+        "referenceId": "694da04d-1ffc-435c-8b4b-59cc23ac8003"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:45.371Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s09"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": null,
+      "url": null,
+      "title": "Uptown Funk",
+      "artist": "Mark Ronson",
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "GBARL1401524",
+      "musicBrainzId": "38e06968-af06-44ea-9eba-a1a275832767",
+      "title": "Uptown Funk (feat. Bruno Mars)",
+      "artists": [
+        "Mark Ronson"
+      ],
+      "durationMs": 270000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "Uptown Special",
+        "upc": "886444959797",
+        "releaseDate": "2015-01-13",
+        "source": "deezer",
+        "sourceId": "9411436"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "metadata",
+      "score": 100,
+      "evidenceCoverage": 0.85,
+      "confidence": "high",
+      "warnings": [
+        "duration_not_supplied"
+      ]
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/song/984607460",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "38e06968-af06-44ea-9eba-a1a275832767",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:42.949Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/92734438",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "92734438",
+        "availability": "unknown",
+        "evidenceType": "isrc_from_match",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:42.949Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/32OlwWuMpZ6b0aN2RZOeMS",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "38e06968-af06-44ea-9eba-a1a275832767",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:42.949Z",
+        "alternateUrls": [
+          "https://open.spotify.com/track/57n3qOwXcoRMyGFjeqC1Rh"
+        ]
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=tYvFa2ARD24",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "38e06968-af06-44ea-9eba-a1a275832767",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:42.949Z",
+        "alternateUrls": [
+          "https://music.youtube.com/watch?v=OPf0YbXqDm0"
+        ]
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/39249713",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "38e06968-af06-44ea-9eba-a1a275832767",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:42.949Z",
+        "alternateUrls": [
+          "https://tidal.com/track/44732724"
+        ]
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:42.949Z",
+        "referenceId": "s09"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:42.949Z",
+        "referenceId": "92734438"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:42.949Z",
+        "referenceId": "38e06968-af06-44ea-9eba-a1a275832767"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:42.949Z",
+        "referenceId": "9411436"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:42.949Z",
+        "referenceId": "38e06968-af06-44ea-9eba-a1a275832767"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:42.949Z",
+        "referenceId": "92734438"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:42.949Z",
+        "referenceId": "38e06968-af06-44ea-9eba-a1a275832767"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:42.949Z",
+        "referenceId": "38e06968-af06-44ea-9eba-a1a275832767"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:42.949Z",
+        "referenceId": "38e06968-af06-44ea-9eba-a1a275832767"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:46.657Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s08"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": null,
+      "url": null,
+      "title": "Levitating",
+      "artist": "Dua Lipa",
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "GBAHT1901299",
+      "musicBrainzId": "957df7c5-9c3a-4dbc-b139-f339f2378986",
+      "title": "Levitating",
+      "artists": [
+        "Dua Lipa"
+      ],
+      "durationMs": 203000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "Future Nostalgia",
+        "upc": "190295092665",
+        "releaseDate": "2020-10-30",
+        "source": "deezer",
+        "sourceId": "182811182"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "metadata",
+      "score": 100,
+      "evidenceCoverage": 0.85,
+      "confidence": "high",
+      "warnings": [
+        "duration_not_supplied",
+        "recording_released_under_multiple_isrcs"
+      ]
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/album/levitating/1538003494?i=1538003843",
+        "status": "matched",
+        "provider": "itunes",
+        "sourceId": "1538003843",
+        "availability": "available",
+        "evidenceType": "metadata_match",
+        "matchScore": 100,
+        "retrievedAt": "2026-12-02T14:24:41.547Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/1124841682",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "1124841682",
+        "availability": "unknown",
+        "evidenceType": "isrc_from_match",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:41.547Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/58SZgPQmD9wdxkpY0tTPIc",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "957df7c5-9c3a-4dbc-b139-f339f2378986",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:41.547Z"
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=OsfAnsMY21M",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "957df7c5-9c3a-4dbc-b139-f339f2378986",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:41.547Z"
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/171413005",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "957df7c5-9c3a-4dbc-b139-f339f2378986",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:41.547Z"
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:41.547Z",
+        "referenceId": "s08"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:41.547Z",
+        "referenceId": "1124841682"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:41.547Z",
+        "referenceId": "957df7c5-9c3a-4dbc-b139-f339f2378986"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:41.547Z",
+        "referenceId": "182811182"
+      },
+      {
+        "source": "itunes",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:41.547Z",
+        "referenceId": "1538003843"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:41.547Z",
+        "referenceId": "1124841682"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:41.547Z",
+        "referenceId": "957df7c5-9c3a-4dbc-b139-f339f2378986"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:41.547Z",
+        "referenceId": "957df7c5-9c3a-4dbc-b139-f339f2378986"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:41.547Z",
+        "referenceId": "957df7c5-9c3a-4dbc-b139-f339f2378986"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:48.501Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s10"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": null,
+      "url": null,
+      "title": "Someone Like You",
+      "artist": "Adele",
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "GBBKS1000351",
+      "musicBrainzId": "028efe7f-cdfb-4135-846f-848f2fff15b1",
+      "title": "Someone Like You",
+      "artists": [
+        "Adele"
+      ],
+      "durationMs": 285000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "21",
+        "upc": "191404113851",
+        "releaseDate": "2011-02-22",
+        "source": "deezer",
+        "sourceId": "192713382"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "metadata",
+      "score": 100,
+      "evidenceCoverage": 0.85,
+      "confidence": "high",
+      "warnings": [
+        "duration_not_supplied"
+      ]
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/album/someone-like-you/1544491232?i=1544491998",
+        "status": "matched",
+        "provider": "itunes",
+        "sourceId": "1544491998",
+        "availability": "available",
+        "evidenceType": "metadata_match",
+        "matchScore": 100,
+        "retrievedAt": "2026-12-02T14:24:43.808Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/1174603092",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "1174603092",
+        "availability": "unknown",
+        "evidenceType": "isrc_from_match",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:43.808Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/3bNv3VuUOKgrf5hu3YcuRo",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "028efe7f-cdfb-4135-846f-848f2fff15b1",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:43.808Z",
+        "alternateUrls": [
+          "https://open.spotify.com/track/5lkpeJwmQKgY3bX2zChjxX"
+        ]
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=hLQl3WQQoQ0",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "028efe7f-cdfb-4135-846f-848f2fff15b1",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:43.808Z"
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/165813937",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "028efe7f-cdfb-4135-846f-848f2fff15b1",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:43.808Z"
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:43.808Z",
+        "referenceId": "s10"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:43.808Z",
+        "referenceId": "1174603092"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:43.808Z",
+        "referenceId": "028efe7f-cdfb-4135-846f-848f2fff15b1"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:43.808Z",
+        "referenceId": "192713382"
+      },
+      {
+        "source": "itunes",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:43.808Z",
+        "referenceId": "1544491998"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:43.808Z",
+        "referenceId": "1174603092"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:43.808Z",
+        "referenceId": "028efe7f-cdfb-4135-846f-848f2fff15b1"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:43.808Z",
+        "referenceId": "028efe7f-cdfb-4135-846f-848f2fff15b1"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:43.808Z",
+        "referenceId": "028efe7f-cdfb-4135-846f-848f2fff15b1"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:51.543Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s14"
+    ],
+    "status": "ambiguous",
+    "input": {
+      "isrc": null,
+      "url": null,
+      "title": "Hotel California",
+      "artist": "Eagles",
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": null,
+      "musicBrainzId": null,
+      "title": null,
+      "artists": [],
+      "durationMs": null,
+      "version": null
+    },
+    "releases": [],
+    "market": "US",
+    "match": {
+      "method": "metadata",
+      "score": 88.2,
+      "evidenceCoverage": 0.85,
+      "confidence": "medium",
+      "warnings": []
+    },
+    "links": {
+      "appleMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      },
+      "deezer": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      },
+      "spotify": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      },
+      "youtubeMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      },
+      "tidal": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "candidates": [
+      {
+        "source": "deezer",
+        "sourceId": "426703682",
+        "title": "Hotel California (2013 Remaster)",
+        "artists": [
+          "Eagles"
+        ],
+        "durationMs": 391000,
+        "isrc": "USEE11300353",
+        "url": "https://www.deezer.com/track/426703682",
+        "score": 75,
+        "normalizedScore": 88.2,
+        "evidenceCoverage": 0.85
+      },
+      {
+        "source": "deezer",
+        "sourceId": "68097787",
+        "title": "Hotel California (2013 Remaster)",
+        "artists": [
+          "Eagles"
+        ],
+        "durationMs": 391000,
+        "isrc": "USEE11300353",
+        "url": "https://www.deezer.com/track/68097787",
+        "score": 75,
+        "normalizedScore": 88.2,
+        "evidenceCoverage": 0.85
+      },
+      {
+        "source": "deezer",
+        "sourceId": "642692332",
+        "title": "Hotel California (Live On MTV, 1994)",
+        "artists": [
+          "Eagles"
+        ],
+        "durationMs": 432000,
+        "isrc": "USWWW0202466",
+        "url": "https://www.deezer.com/track/642692332",
+        "score": 75,
+        "normalizedScore": 88.2,
+        "evidenceCoverage": 0.85
+      },
+      {
+        "source": "deezer",
+        "sourceId": "426703852",
+        "title": "Hotel California (Live at The Forum, Los Angeles, CA, 10/20-22/1976)",
+        "artists": [
+          "Eagles"
+        ],
+        "durationMs": 409000,
+        "isrc": "USRH11703166",
+        "url": "https://www.deezer.com/track/426703852",
+        "score": 75,
+        "normalizedScore": 88.2,
+        "evidenceCoverage": 0.85
+      },
+      {
+        "source": "deezer",
+        "sourceId": "14611326",
+        "title": "Hotel California (Live; 1999 Remaster)",
+        "artists": [
+          "Eagles"
+        ],
+        "durationMs": 420000,
+        "isrc": "USEE19900349",
+        "url": "https://www.deezer.com/track/14611326",
+        "score": 75,
+        "normalizedScore": 88.2,
+        "evidenceCoverage": 0.85
+      }
+    ],
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:51.647Z",
+        "referenceId": "s14"
+      }
+    ],
+    "errors": [],
+    "billable": false,
+    "processedAt": "2026-12-02T14:24:51.949Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s12"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": null,
+      "url": null,
+      "title": "Smells Like Teen Spirit",
+      "artist": "Nirvana",
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "USGF19942501",
+      "musicBrainzId": "5fb524f1-8cc8-4c04-a921-e34c0a911ea7",
+      "title": "Smells Like Teen Spirit",
+      "artists": [
+        "Nirvana"
+      ],
+      "durationMs": 301000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "Nevermind (Deluxe Edition)",
+        "upc": "602527809045",
+        "releaseDate": "2011-09-27",
+        "source": "deezer",
+        "sourceId": "1252979"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "metadata",
+      "score": 100,
+      "evidenceCoverage": 0.85,
+      "confidence": "high",
+      "warnings": [
+        "duration_not_supplied"
+      ]
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/song/1586410661",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "5fb524f1-8cc8-4c04-a921-e34c0a911ea7",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:46.847Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/13693497",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "13693497",
+        "availability": "unknown",
+        "evidenceType": "isrc_from_match",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:46.847Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/1f3yAtsJtY87CTmM8RLnxf",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "5fb524f1-8cc8-4c04-a921-e34c0a911ea7",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:46.847Z"
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=ljUtuoFt-8c",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "5fb524f1-8cc8-4c04-a921-e34c0a911ea7",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:46.847Z",
+        "alternateUrls": [
+          "https://music.youtube.com/watch?v=hTWKbfoikeg"
+        ]
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/7772083",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "5fb524f1-8cc8-4c04-a921-e34c0a911ea7",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:46.847Z"
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:46.847Z",
+        "referenceId": "s12"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:46.847Z",
+        "referenceId": "13693497"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:46.847Z",
+        "referenceId": "5fb524f1-8cc8-4c04-a921-e34c0a911ea7"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:46.847Z",
+        "referenceId": "1252979"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:46.847Z",
+        "referenceId": "5fb524f1-8cc8-4c04-a921-e34c0a911ea7"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:46.847Z",
+        "referenceId": "13693497"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:46.847Z",
+        "referenceId": "5fb524f1-8cc8-4c04-a921-e34c0a911ea7"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:46.847Z",
+        "referenceId": "5fb524f1-8cc8-4c04-a921-e34c0a911ea7"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:46.847Z",
+        "referenceId": "5fb524f1-8cc8-4c04-a921-e34c0a911ea7"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:52.722Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s15"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": null,
+      "url": null,
+      "title": "Blank Space",
+      "artist": "Taylor Swift",
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "USCJY1431309",
+      "musicBrainzId": "c3fe7791-0a91-4f0a-a89b-b056f38d3cde",
+      "title": "Blank Space",
+      "artists": [
+        "Taylor Swift"
+      ],
+      "durationMs": 232000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "1989 (Big Machine Radio Release Special)",
+        "upc": "843930039562",
+        "releaseDate": "2018-12-13",
+        "source": "deezer",
+        "sourceId": "81389512"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "metadata",
+      "score": 100,
+      "evidenceCoverage": 0.85,
+      "confidence": "high",
+      "warnings": [
+        "duration_not_supplied"
+      ]
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/song/1440933517",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "c3fe7791-0a91-4f0a-a89b-b056f38d3cde",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:51.983Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/602092412",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "602092412",
+        "availability": "unknown",
+        "evidenceType": "isrc_from_match",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:51.983Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/1G2JHXxbKpFIuJNpmv3yU8",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "c3fe7791-0a91-4f0a-a89b-b056f38d3cde",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:51.983Z",
+        "alternateUrls": [
+          "https://open.spotify.com/track/1kHEuJRasudLhjvnbfc4yS",
+          "https://open.spotify.com/track/1p80LdxRV74UKvL8gnD7ky",
+          "https://open.spotify.com/track/1u8c2t2Cy7UBoG4ArRcF5g"
+        ]
+      },
+      "youtubeMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/100366314",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "c3fe7791-0a91-4f0a-a89b-b056f38d3cde",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:51.983Z",
+        "alternateUrls": [
+          "https://tidal.com/track/121444596",
+          "https://tidal.com/track/199935416",
+          "https://tidal.com/track/37263845"
+        ]
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:51.983Z",
+        "referenceId": "s15"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:51.983Z",
+        "referenceId": "602092412"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:51.983Z",
+        "referenceId": "c3fe7791-0a91-4f0a-a89b-b056f38d3cde"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:51.983Z",
+        "referenceId": "81389512"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:51.983Z",
+        "referenceId": "c3fe7791-0a91-4f0a-a89b-b056f38d3cde"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:51.983Z",
+        "referenceId": "602092412"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:51.983Z",
+        "referenceId": "c3fe7791-0a91-4f0a-a89b-b056f38d3cde"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:51.983Z",
+        "referenceId": "c3fe7791-0a91-4f0a-a89b-b056f38d3cde"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:54.054Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s11"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": null,
+      "url": null,
+      "title": "Viva la Vida",
+      "artist": "Coldplay",
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "GBAYE0800265",
+      "musicBrainzId": "307ce9da-5690-4e21-ab71-9d12ea106e52",
+      "title": "Viva La Vida",
+      "artists": [
+        "Coldplay"
+      ],
+      "durationMs": 242000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "Viva La Vida or Death and All His Friends",
+        "upc": "5099921211454",
+        "releaseDate": "2008-05-26",
+        "source": "deezer",
+        "sourceId": "303627"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "metadata",
+      "score": 100,
+      "evidenceCoverage": 0.85,
+      "confidence": "high",
+      "warnings": [
+        "duration_not_supplied"
+      ]
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/album/viva-la-vida/1122773394?i=1122773680",
+        "status": "matched",
+        "provider": "itunes",
+        "sourceId": "1122773680",
+        "availability": "available",
+        "evidenceType": "metadata_match",
+        "matchScore": 100,
+        "retrievedAt": "2026-12-02T14:24:45.483Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/3157972",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "3157972",
+        "availability": "unknown",
+        "evidenceType": "isrc_from_match",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:45.483Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/1mea3bSkSGXuIRvnydlB5b",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "307ce9da-5690-4e21-ab71-9d12ea106e52",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:45.483Z"
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=ALsvdSA9tOU",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "307ce9da-5690-4e21-ab71-9d12ea106e52",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:45.483Z"
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/68641616",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "307ce9da-5690-4e21-ab71-9d12ea106e52",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:45.483Z"
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:45.483Z",
+        "referenceId": "s11"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:45.483Z",
+        "referenceId": "3157972"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:45.483Z",
+        "referenceId": "307ce9da-5690-4e21-ab71-9d12ea106e52"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:45.483Z",
+        "referenceId": "303627"
+      },
+      {
+        "source": "itunes",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:45.483Z",
+        "referenceId": "1122773680"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:45.483Z",
+        "referenceId": "3157972"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:45.483Z",
+        "referenceId": "307ce9da-5690-4e21-ab71-9d12ea106e52"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:45.483Z",
+        "referenceId": "307ce9da-5690-4e21-ab71-9d12ea106e52"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:45.483Z",
+        "referenceId": "307ce9da-5690-4e21-ab71-9d12ea106e52"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:54.667Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s16"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": null,
+      "url": null,
+      "title": "Despacito",
+      "artist": "Luis Fonsi",
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "USUM71607007",
+      "musicBrainzId": "1109d8da-ce4a-4739-9414-242dc3e9b81c",
+      "title": "Despacito",
+      "artists": [
+        "Luis Fonsi"
+      ],
+      "durationMs": 228000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "VIDA",
+        "upc": "602577335679",
+        "releaseDate": "2019-02-01",
+        "source": "deezer",
+        "sourceId": "85603632"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "metadata",
+      "score": 100,
+      "evidenceCoverage": 0.85,
+      "confidence": "high",
+      "warnings": [
+        "duration_not_supplied",
+        "recording_released_under_multiple_isrcs"
+      ]
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/song/1447401620",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "1109d8da-ce4a-4739-9414-242dc3e9b81c",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:52.798Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/623698142",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "623698142",
+        "availability": "unknown",
+        "evidenceType": "isrc_from_match",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:52.798Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/6habFhsOp2NvshLv26DqMb",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "1109d8da-ce4a-4739-9414-242dc3e9b81c",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:52.798Z"
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=FWOXAPI5kZg",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "1109d8da-ce4a-4739-9414-242dc3e9b81c",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:52.798Z",
+        "alternateUrls": [
+          "https://music.youtube.com/watch?v=FXovf5dsRTw"
+        ]
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/103378046",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "1109d8da-ce4a-4739-9414-242dc3e9b81c",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:52.798Z"
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:52.798Z",
+        "referenceId": "s16"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:52.798Z",
+        "referenceId": "623698142"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:52.798Z",
+        "referenceId": "1109d8da-ce4a-4739-9414-242dc3e9b81c"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:52.798Z",
+        "referenceId": "85603632"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:52.798Z",
+        "referenceId": "1109d8da-ce4a-4739-9414-242dc3e9b81c"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:52.798Z",
+        "referenceId": "623698142"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:52.798Z",
+        "referenceId": "1109d8da-ce4a-4739-9414-242dc3e9b81c"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:52.798Z",
+        "referenceId": "1109d8da-ce4a-4739-9414-242dc3e9b81c"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:52.798Z",
+        "referenceId": "1109d8da-ce4a-4739-9414-242dc3e9b81c"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:55.548Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s17"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": null,
+      "url": null,
+      "title": "Take On Me",
+      "artist": "a-ha",
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "USWB19901214",
+      "musicBrainzId": "12f65dca-de8f-43fe-a65d-f12a02aaadf3",
+      "title": "Take on Me",
+      "artists": [
+        "a-ha"
+      ],
+      "durationMs": 227000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "Hunting High and Low",
+        "upc": "075992530064",
+        "releaseDate": "1985-06-12",
+        "source": "deezer",
+        "sourceId": "80521"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "metadata",
+      "score": 100,
+      "evidenceCoverage": 0.85,
+      "confidence": "high",
+      "warnings": [
+        "duration_not_supplied",
+        "recording_released_under_multiple_isrcs"
+      ]
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/song/1812432741",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "12f65dca-de8f-43fe-a65d-f12a02aaadf3",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:54.104Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/664107",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "664107",
+        "availability": "unknown",
+        "evidenceType": "isrc_from_match",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:54.104Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/2n4zllK7PoPbJUXfWGpVmO",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "12f65dca-de8f-43fe-a65d-f12a02aaadf3",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:54.104Z",
+        "alternateUrls": [
+          "https://open.spotify.com/track/49HCQYPAu3WHrekxhJfrTs"
+        ]
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=HzdD8kbDzZA",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "12f65dca-de8f-43fe-a65d-f12a02aaadf3",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:54.104Z"
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/68673367",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "12f65dca-de8f-43fe-a65d-f12a02aaadf3",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:54.104Z",
+        "alternateUrls": [
+          "https://tidal.com/track/115810275"
+        ]
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:54.104Z",
+        "referenceId": "s17"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:54.104Z",
+        "referenceId": "664107"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:54.104Z",
+        "referenceId": "12f65dca-de8f-43fe-a65d-f12a02aaadf3"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:54.104Z",
+        "referenceId": "80521"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:54.104Z",
+        "referenceId": "12f65dca-de8f-43fe-a65d-f12a02aaadf3"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:54.104Z",
+        "referenceId": "664107"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:54.104Z",
+        "referenceId": "12f65dca-de8f-43fe-a65d-f12a02aaadf3"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:54.104Z",
+        "referenceId": "12f65dca-de8f-43fe-a65d-f12a02aaadf3"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:54.104Z",
+        "referenceId": "12f65dca-de8f-43fe-a65d-f12a02aaadf3"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:56.439Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s13"
+    ],
+    "status": "matched",
+    "input": {
+      "isrc": null,
+      "url": null,
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "USSM19902991",
+      "musicBrainzId": "f980fc14-e29b-481d-ad3a-5ed9b4ab6340",
+      "title": "Billie Jean",
+      "artists": [
+        "Michael Jackson"
+      ],
+      "durationMs": 293000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "Michael Jackson's This Is It",
+        "upc": "884977399295",
+        "releaseDate": "2009-10-26",
+        "source": "deezer",
+        "sourceId": "423368"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "metadata",
+      "score": 100,
+      "evidenceCoverage": 0.85,
+      "confidence": "high",
+      "warnings": [
+        "duration_not_supplied",
+        "recording_released_under_multiple_isrcs"
+      ]
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/album/billie-jean/269572838?i=269573364",
+        "status": "matched",
+        "provider": "itunes",
+        "sourceId": "269573364",
+        "availability": "available",
+        "evidenceType": "metadata_match",
+        "matchScore": 100,
+        "retrievedAt": "2026-12-02T14:24:48.556Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/4603408",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "4603408",
+        "availability": "unknown",
+        "evidenceType": "isrc_from_match",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:48.556Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/0MHgys5H8i0bvpIScMeNTl",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "f980fc14-e29b-481d-ad3a-5ed9b4ab6340",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:48.556Z",
+        "alternateUrls": [
+          "https://open.spotify.com/track/0Pta7osIb37yGqah9k3zOp",
+          "https://open.spotify.com/track/3SkeDDHXP7IKUEkW4W9zmP",
+          "https://open.spotify.com/track/4WSfyC9pFp0nc8OD0rHyaD"
+        ]
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=P_7q2RJtVQA",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "f980fc14-e29b-481d-ad3a-5ed9b4ab6340",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:48.556Z"
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/11335979",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "f980fc14-e29b-481d-ad3a-5ed9b4ab6340",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:48.556Z",
+        "alternateUrls": [
+          "https://tidal.com/track/11738484",
+          "https://tidal.com/track/516690650",
+          "https://tidal.com/track/5279053"
+        ]
+      },
+      "amazonMusic": {
+        "url": "https://music.amazon.com/tracks/B0013DA95O",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "f980fc14-e29b-481d-ad3a-5ed9b4ab6340",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:48.556Z"
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:48.556Z",
+        "referenceId": "s13"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:48.556Z",
+        "referenceId": "4603408"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:48.556Z",
+        "referenceId": "f980fc14-e29b-481d-ad3a-5ed9b4ab6340"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:48.556Z",
+        "referenceId": "423368"
+      },
+      {
+        "source": "itunes",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:48.556Z",
+        "referenceId": "269573364"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:48.556Z",
+        "referenceId": "4603408"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:48.556Z",
+        "referenceId": "f980fc14-e29b-481d-ad3a-5ed9b4ab6340"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:48.556Z",
+        "referenceId": "f980fc14-e29b-481d-ad3a-5ed9b4ab6340"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:48.556Z",
+        "referenceId": "f980fc14-e29b-481d-ad3a-5ed9b4ab6340"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.amazonMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:48.556Z",
+        "referenceId": "f980fc14-e29b-481d-ad3a-5ed9b4ab6340"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:24:57.593Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s18"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": null,
+      "url": null,
+      "title": "Wonderwall",
+      "artist": "Oasis",
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "GBAAW9500189",
+      "musicBrainzId": "580f4553-e29a-4d19-989c-1b097b76de48",
+      "title": "Wonderwall",
+      "artists": [
+        "Oasis"
+      ],
+      "durationMs": 258000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "(What's The Story) Morning Glory?",
+        "upc": "5051961007107",
+        "releaseDate": "1995-10-03",
+        "source": "deezer",
+        "sourceId": "153406392"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "metadata",
+      "score": 100,
+      "evidenceCoverage": 0.85,
+      "confidence": "high",
+      "warnings": [
+        "duration_not_supplied"
+      ]
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/album/wonderwall/1517447039?i=1517447333",
+        "status": "matched",
+        "provider": "itunes",
+        "sourceId": "1517447333",
+        "availability": "available",
+        "evidenceType": "metadata_match",
+        "matchScore": 100,
+        "retrievedAt": "2026-12-02T14:24:54.948Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/985745702",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "985745702",
+        "availability": "unknown",
+        "evidenceType": "isrc_from_match",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:54.948Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/1qPbGZqppFwLwcBC1JQ6Vr",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "580f4553-e29a-4d19-989c-1b097b76de48",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:54.948Z"
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=irrkX4yKfMo",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "580f4553-e29a-4d19-989c-1b097b76de48",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:54.948Z",
+        "alternateUrls": [
+          "https://music.youtube.com/watch?v=vU05Eksc_iM"
+        ]
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/17892841",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "580f4553-e29a-4d19-989c-1b097b76de48",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:54.948Z"
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:54.948Z",
+        "referenceId": "s18"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:54.948Z",
+        "referenceId": "985745702"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:54.948Z",
+        "referenceId": "580f4553-e29a-4d19-989c-1b097b76de48"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:54.948Z",
+        "referenceId": "153406392"
+      },
+      {
+        "source": "itunes",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:54.948Z",
+        "referenceId": "1517447333"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:54.948Z",
+        "referenceId": "985745702"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:54.948Z",
+        "referenceId": "580f4553-e29a-4d19-989c-1b097b76de48"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:54.948Z",
+        "referenceId": "580f4553-e29a-4d19-989c-1b097b76de48"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:54.948Z",
+        "referenceId": "580f4553-e29a-4d19-989c-1b097b76de48"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:25:00.754Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s20"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": null,
+      "url": null,
+      "title": "Stay With Me",
+      "artist": "Sam Smith",
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "GBUM71308833",
+      "musicBrainzId": "e4c0494d-5ab6-479a-a527-cfdc41f7c595",
+      "title": "Stay With Me",
+      "artists": [
+        "Sam Smith"
+      ],
+      "durationMs": 172000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "In The Lonely Hour (Drowning Shadows Edition)",
+        "upc": "602547605078",
+        "releaseDate": "2015-11-06",
+        "source": "deezer",
+        "sourceId": "11603598"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "metadata",
+      "score": 100,
+      "evidenceCoverage": 0.85,
+      "confidence": "high",
+      "warnings": [
+        "duration_not_supplied"
+      ]
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/song/1445315496",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "e4c0494d-5ab6-479a-a527-cfdc41f7c595",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:56.516Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/111780376",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "111780376",
+        "availability": "unknown",
+        "evidenceType": "isrc_from_match",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:56.516Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/5Nm9ERjJZ5oyfXZTECKmRt",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "e4c0494d-5ab6-479a-a527-cfdc41f7c595",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:56.516Z"
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=7hkL4zDCKhs",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "e4c0494d-5ab6-479a-a527-cfdc41f7c595",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:56.516Z",
+        "alternateUrls": [
+          "https://music.youtube.com/watch?v=cN5cEcXRUkM"
+        ]
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/29583011",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "e4c0494d-5ab6-479a-a527-cfdc41f7c595",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:56.516Z"
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:56.516Z",
+        "referenceId": "s20"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:56.516Z",
+        "referenceId": "111780376"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:56.516Z",
+        "referenceId": "e4c0494d-5ab6-479a-a527-cfdc41f7c595"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:56.516Z",
+        "referenceId": "11603598"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:56.516Z",
+        "referenceId": "e4c0494d-5ab6-479a-a527-cfdc41f7c595"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:56.516Z",
+        "referenceId": "111780376"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:24:56.516Z",
+        "referenceId": "e4c0494d-5ab6-479a-a527-cfdc41f7c595"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:56.516Z",
+        "referenceId": "e4c0494d-5ab6-479a-a527-cfdc41f7c595"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:24:56.516Z",
+        "referenceId": "e4c0494d-5ab6-479a-a527-cfdc41f7c595"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:25:01.651Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s19"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": null,
+      "url": null,
+      "title": "Shallow",
+      "artist": "Lady Gaga",
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "USUM71813192",
+      "musicBrainzId": "e8191687-56bf-4e69-860f-a898735ec268",
+      "title": "Shallow",
+      "artists": [
+        "Lady Gaga"
+      ],
+      "durationMs": 216000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "A Star Is Born Soundtrack",
+        "upc": "602567780861",
+        "releaseDate": "2018-10-05",
+        "source": "deezer",
+        "sourceId": "74434962"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "metadata",
+      "score": 100,
+      "evidenceCoverage": 0.85,
+      "confidence": "high",
+      "warnings": [
+        "duration_not_supplied"
+      ]
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/album/shallow/1434371867?i=1434371887",
+        "status": "matched",
+        "provider": "itunes",
+        "sourceId": "1434371887",
+        "availability": "available",
+        "evidenceType": "metadata_match",
+        "matchScore": 100,
+        "retrievedAt": "2026-12-02T14:24:55.701Z"
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/561856742",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "561856742",
+        "availability": "unknown",
+        "evidenceType": "isrc_from_match",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:24:55.701Z"
+      },
+      "spotify": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      },
+      "youtubeMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      },
+      "tidal": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "customer",
+        "fieldPaths": [
+          "input"
+        ],
+        "observedAt": "2026-12-02T14:24:55.701Z",
+        "referenceId": "s19"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:24:55.701Z",
+        "referenceId": "561856742"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:24:55.701Z",
+        "referenceId": "e8191687-56bf-4e69-860f-a898735ec268"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:24:55.701Z",
+        "referenceId": "74434962"
+      },
+      {
+        "source": "itunes",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:24:55.701Z",
+        "referenceId": "1434371887"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:24:55.701Z",
+        "referenceId": "561856742"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:25:03.826Z"
+  },
+  {
+    "schemaVersion": "1.0",
+    "requestIds": [
+      "s04"
+    ],
+    "status": "partial",
+    "input": {
+      "isrc": null,
+      "url": "https://open.spotify.com/track/69kOkLUCkxIZYexIgSG8rq",
+      "title": null,
+      "artist": null,
+      "durationMs": null,
+      "album": null,
+      "upc": null,
+      "version": null
+    },
+    "recording": {
+      "isrc": "USQX91300108",
+      "musicBrainzId": "833f00e1-781f-4edd-90e4-e52712618862",
+      "title": "Get Lucky (feat. Pharrell Williams and Nile Rodgers)",
+      "artists": [
+        "Daft Punk",
+        "Pharrell Williams",
+        "Nile Rodgers"
+      ],
+      "durationMs": 367000,
+      "version": null
+    },
+    "releases": [
+      {
+        "title": "Random Access Memories",
+        "upc": "886443927087",
+        "releaseDate": "2013-05-17",
+        "source": "deezer",
+        "sourceId": "6575789"
+      }
+    ],
+    "market": "US",
+    "match": {
+      "method": "reference_relation",
+      "score": null,
+      "evidenceCoverage": null,
+      "confidence": "high",
+      "warnings": []
+    },
+    "links": {
+      "appleMusic": {
+        "url": "https://music.apple.com/us/song/1673536443",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "833f00e1-781f-4edd-90e4-e52712618862",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:25:09.049Z",
+        "alternateUrls": [
+          "https://music.apple.com/us/song/617154366"
+        ]
+      },
+      "deezer": {
+        "url": "https://www.deezer.com/track/67238735",
+        "status": "matched",
+        "provider": "deezer",
+        "sourceId": "67238735",
+        "availability": "available",
+        "evidenceType": "isrc_from_reference",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:25:09.049Z"
+      },
+      "spotify": {
+        "url": "https://open.spotify.com/track/118Opfz7qv2KA1g3Pmyk9T",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "833f00e1-781f-4edd-90e4-e52712618862",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:25:09.049Z",
+        "alternateUrls": [
+          "https://open.spotify.com/track/2olIQt0rL0hOHau1SJ4xf2",
+          "https://open.spotify.com/track/66xHyI6ITToQPm7PdOzIyn",
+          "https://open.spotify.com/track/69kOkLUCkxIZYexIgSG8rq"
+        ]
+      },
+      "youtubeMusic": {
+        "url": "https://music.youtube.com/watch?v=4D7u5KF7SP8",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "833f00e1-781f-4edd-90e4-e52712618862",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:25:09.049Z",
+        "alternateUrls": [
+          "https://music.youtube.com/watch?v=5NV6Rdv1a3I"
+        ]
+      },
+      "tidal": {
+        "url": "https://tidal.com/track/20115564",
+        "status": "matched",
+        "provider": "musicbrainz",
+        "sourceId": "833f00e1-781f-4edd-90e4-e52712618862",
+        "availability": "unknown",
+        "evidenceType": "reference_relation",
+        "matchScore": null,
+        "retrievedAt": "2026-12-02T14:25:09.049Z",
+        "alternateUrls": [
+          "https://tidal.com/track/211822900",
+          "https://tidal.com/track/293301151"
+        ]
+      },
+      "amazonMusic": {
+        "url": null,
+        "status": "not_found",
+        "provider": null,
+        "sourceId": null,
+        "availability": "unknown",
+        "evidenceType": null,
+        "matchScore": null,
+        "retrievedAt": null
+      }
+    },
+    "provenance": [
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "recording.isrc",
+          "recording.title",
+          "recording.artists",
+          "recording.durationMs"
+        ],
+        "observedAt": "2026-12-02T14:25:09.049Z",
+        "referenceId": "67238735"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "recording.musicBrainzId"
+        ],
+        "observedAt": "2026-12-02T14:25:09.049Z",
+        "referenceId": "833f00e1-781f-4edd-90e4-e52712618862"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "releases[0]"
+        ],
+        "observedAt": "2026-12-02T14:25:09.049Z",
+        "referenceId": "6575789"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.appleMusic"
+        ],
+        "observedAt": "2026-12-02T14:25:09.049Z",
+        "referenceId": "833f00e1-781f-4edd-90e4-e52712618862"
+      },
+      {
+        "source": "deezer",
+        "fieldPaths": [
+          "links.deezer"
+        ],
+        "observedAt": "2026-12-02T14:25:09.049Z",
+        "referenceId": "67238735"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.spotify"
+        ],
+        "observedAt": "2026-12-02T14:25:09.049Z",
+        "referenceId": "833f00e1-781f-4edd-90e4-e52712618862"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.youtubeMusic"
+        ],
+        "observedAt": "2026-12-02T14:25:09.049Z",
+        "referenceId": "833f00e1-781f-4edd-90e4-e52712618862"
+      },
+      {
+        "source": "musicbrainz",
+        "fieldPaths": [
+          "links.tidal"
+        ],
+        "observedAt": "2026-12-02T14:25:09.049Z",
+        "referenceId": "833f00e1-781f-4edd-90e4-e52712618862"
+      }
+    ],
+    "errors": [],
+    "billable": true,
+    "processedAt": "2026-12-02T14:25:09.170Z"
+  }
+]
